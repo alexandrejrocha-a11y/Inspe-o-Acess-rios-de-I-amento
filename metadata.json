@@ -1,0 +1,6 @@
+{
+  "name": "IçaCheck",
+  "description": "Inspeção e rastreio de materiais de içamento e amarração com fotos de danos e upload de certificados no Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
